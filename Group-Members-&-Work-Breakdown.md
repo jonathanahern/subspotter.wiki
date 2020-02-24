@@ -6,16 +6,16 @@
 * Style the login/signup - Joe
 * Create navbar and logo - Jonathan
 ## Day 2
-* Backend of event creation - Jason
+* Backend of event creation and create all tables- Jason
 * Event creation form and integrate AWS - Joe
-* Add subway table and seed subway stops - Jonathan
+* Seed subway stops and add Google maps API - Jonathan
 ## Day 3
-* Create database for subway stops - Jason
+* Backend for the Wall - Jason
 * Upload pictures to events database - Joe
-* Add subway map and seed subway stops - Jonathan
+* Style subway map and add functionality - Jonathan
 ## Day 4
-* Backend for Wall of Shame/Fame - Jason
-* CSS a Wall of Shame/Fame - Joe
-* Add map coordinates for stops and display events - Jonathan
+* Add functionality to Wall - Jason
+* CSS the Wall - Joe
+* Add functionality to map - Jonathan
 ## Day 5
 * Clean up loose ends - All
