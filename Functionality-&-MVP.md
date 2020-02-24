@@ -1,5 +1,3 @@
-# MVPs
-
 ## Auth
 * Signup user
 * Login/Logout user
@@ -17,12 +15,7 @@
 ## Wall of Shame/Fame
 * Organize and filter perps by event and location
 
-
 # Bonus MVPs
-## Comments and Confirmations
 * Leave comments and confirmation on events
-
-## Links to device's camera
-
-## Port to React Native
-* Downloadable from the app store 
+* Links to device's camera
+* Port to React Native
