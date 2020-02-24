@@ -18,4 +18,4 @@
 * CSS the Wall - Joe
 * Add functionality to map - Jonathan
 ## Day 5
-* Clean up loose ends - All
+* Clean up loose ends production readme - All
