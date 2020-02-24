@@ -2,7 +2,7 @@
 
 ## Day 1
 * Setup wiki and plan out webapp - All
-* Setup the auth system - Jason
+* Setup the auth system and design schema - Jason
 * Style the login/signup - Joe
 * Create navbar and logo - Jonathan
 ## Day 2
