@@ -7,7 +7,7 @@
 * index on `username, unique: true`
 * index on `password`
 
-EVENTS
+## Events
 | **Column Name** | **Data Type** | **Details**                  |
 |-------------|-----------|--------------------------------|
 | id          | String    | not null, primary key          |
@@ -18,7 +18,7 @@ EVENTS
 * index on `user_id`, references `users`
 * index on `stop_id`, references `stops`
 
-STOPS
+## Stops
 | **Column Name** | **Data Type** | **Details**                  |
 |-------------|-----------|---------------------------|
 | id          | String    | not null, primary key     |
