@@ -30,4 +30,4 @@
 * index on `lat`
 * index on `lng`
 
-#### [Home](https://github.com/jonathanahern/subspotter/wiki)
+#### [<==Home](https://github.com/jonathanahern/subspotter/wiki)
