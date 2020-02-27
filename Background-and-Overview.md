@@ -12,3 +12,5 @@ We will need to:
 * Create AWS S3 buckets to store user uploaded images.
 * Create an application where users can interact with the event data.
 * Implement a grid system for specifiying map locations on the map image.
+
+#### [Home](https://github.com/jonathanahern/subspotter/wiki)
