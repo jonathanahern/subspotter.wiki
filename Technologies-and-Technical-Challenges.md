@@ -22,3 +22,5 @@ The data will be displayed on a map created by the Google Maps API. There will b
 * BONUS - Permitting camera access to the web browser
 * BONUS - implementing React Native to allow for improved mobile performance
 * BONUS - search functionality to show different locations
+
+#### [<==Home](https://github.com/jonathanahern/subspotter/wiki)
