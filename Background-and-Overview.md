@@ -13,4 +13,4 @@ We will need to:
 * Create an application where users can interact with the event data.
 * Implement a grid system for specifiying map locations on the map image.
 
-#### [Home](https://github.com/jonathanahern/subspotter/wiki)
+#### [<==Home](https://github.com/jonathanahern/subspotter/wiki)
