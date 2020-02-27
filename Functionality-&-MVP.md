@@ -19,3 +19,5 @@
 * Leave comments and confirmation on events
 * Links to device's camera
 * Port to React Native
+
+#### [<==Home](https://github.com/jonathanahern/subspotter/wiki)
